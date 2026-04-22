@@ -33,7 +33,7 @@ export default async function PostPage({
           src={postImageUrl}
           alt={post.title}
           className="aspect-video rounded-xl"
-          width="550"
+          width="700"
           height="310"
         />
       )}
