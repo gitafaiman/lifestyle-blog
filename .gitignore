@@ -1,13 +1,9 @@
 node_modules/
-.venv/
-env/
-__pycache__/
 dist/
-build/
+.sanity/
 .next/
-.cache/
+out/
 coverage/
 *.log
 .env
 .vscode/
-.DS_Store
